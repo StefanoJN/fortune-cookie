@@ -7,11 +7,11 @@ spec:
   replicas: 1
   selector:
     matchLabels:
-      app: backend
+      app: backend-fortune-cookie
   template:
     metadata:
       labels:
-        app: backend
+        app: backend-fortune-cookie
     spec:
       containers:
       - name: backend

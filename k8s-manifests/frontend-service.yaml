@@ -5,7 +5,7 @@ metadata:
   namespace: default
 spec:
   selector:
-    app: frontend
+    app: frontend-fortune-cookie
   ports:
     - protocol: TCP
       port: 80
