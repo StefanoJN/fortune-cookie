@@ -1,17 +1,17 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: backend-fortune-cookie
+  name: backend
   namespace: default
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: backend-fortune-cookie
+      app: backend
   template:
     metadata:
       labels:
-        app: backend-fortune-cookie
+        app: backend
     spec:
       containers:
       - name: backend

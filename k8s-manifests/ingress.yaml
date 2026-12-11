@@ -1,7 +1,7 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: fortune-cookie-ingress
+  name: fortune
   namespace: default
   annotations:
     nginx.ingress.kubernetes.io/rewrite-target: /
@@ -14,6 +14,6 @@ spec:
         pathType: Prefix
         backend:
           service:
-            name: frontend-fortune-cookie
+            name: frontend
             port:
               number: 80

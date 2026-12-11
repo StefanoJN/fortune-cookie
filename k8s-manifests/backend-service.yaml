@@ -1,11 +1,11 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: backend-fortune-cookie
+  name: backend
   namespace: default
 spec:
   selector:
-    app: backend-fortune-cookie
+    app: backend
   ports:
     - protocol: TCP
       port: 8080
